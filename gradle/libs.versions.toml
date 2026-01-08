@@ -23,7 +23,7 @@ retrofit = "3.0.0"
 okhttp = "5.0.0-alpha.14"
 
 # Serialization
-kotlinxSerialization = "1.8.0"
+kotlinxSerialization = "1.9.0"
 
 # DI
 hilt = "2.54"
