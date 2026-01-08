@@ -1,0 +1,114 @@
+config:
+  validation: true
+  warningsAsErrors: true
+
+complexity:
+  LongParameterList:
+    active: true
+    ignoreDefaultParameters: true
+    ignoreDataClasses: true
+  TooManyFunctions:
+    active: true
+    ignoreAnnotatedFunctions: ['Preview']
+
+naming:
+  FunctionNaming:
+    active: true
+    functionPattern: '[a-zA-Z][a-zA-Z0-9]*'
+    ignoreAnnotated: ['Composable']
+
+style:
+  MagicNumber:
+    active: true
+    ignoreNumbers: ['-1', '0', '1', '2']
+    ignorePropertyDeclaration: true
+    ignoreConstantDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreAnnotation: true
+    ignoreHashCodeFunction: true
+    ignoreEnums: true
+    ignoreRanges: true
+    ignoreExtensionFunctions: true
+
+# Compose Rules (io.nlopez.compose.rules) - v0.5.x
+Compose:
+  # Naming
+  ComposableNaming:
+    active: true
+  ComposableParamOrder:
+    active: true
+
+  # Modifiers (Critical)
+  ModifierMissing:
+    active: true
+    checkModifiersForVisibility: 'only_public'
+  ModifierNotUsedAtRoot:
+    active: true
+  ModifierReused:
+    active: true
+  ModifierWithoutDefault:
+    active: true
+  ModifierComposed:
+    active: true
+  ModifierClickableOrder:
+    active: true
+  ModifierNaming:
+    active: true
+
+  # State Management
+  RememberMissing:
+    active: true
+  RememberContentMissing:
+    active: true
+  MutableStateAutoboxing:
+    active: true
+  MutableStateParameter:
+    active: true
+  MutableParams:
+    active: true
+
+  # ViewModel
+  ViewModelForwarding:
+    active: true
+  ViewModelInjection:
+    active: true
+
+  # Content
+  MultipleContentEmitters:
+    active: true
+  ContentEmitterReturningValues:
+    active: true
+  ContentTrailingLambda:
+    active: true
+  LambdaParameterEventTrailing:
+    active: true
+  LambdaParameterInRestartableEffect:
+    active: true
+
+  # Preview
+  PreviewPublic:
+    active: true
+  PreviewAnnotationNaming:
+    active: true
+
+  # Composition Local
+  CompositionLocalAllowlist:
+    active: false
+  CompositionLocalNaming:
+    active: true
+
+  # Defaults
+  DefaultsVisibility:
+    active: true
+
+  # Material (enforce M3 only)
+  Material2:
+    active: true
+
+  # Opt-in Rules (disabled by default)
+  UnstableCollections:
+    active: false
+  PreviewNaming:
+    active: false
+  ParameterNaming:
+    active: true

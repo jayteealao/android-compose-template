@@ -1,0 +1,27 @@
+version: 2
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      compose:
+        patterns:
+          - "androidx.compose*"
+      lifecycle:
+        patterns:
+          - "androidx.lifecycle*"
+      navigation:
+        patterns:
+          - "androidx.navigation*"
+      testing:
+        patterns:
+          - "junit*"
+          - "androidx.test*"
+          - "robolectric*"
+          - "roborazzi*"
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
